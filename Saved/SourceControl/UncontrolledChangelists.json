@@ -1,0 +1,17 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"D:/Unreal/PROYECTOS/Scripting3_A2/Content/Enemy/Animations/BS_EnemyMovement.uasset",
+				"D:/Unreal/PROYECTOS/Scripting3_A2/Content/Enemy/Animations/BPA_EnemyAnimations.uasset",
+				"D:/Unreal/PROYECTOS/Scripting3_A2/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/3/D3/XWEMBL7KZTNQP83W1KTMXE.uasset",
+				"D:/Unreal/PROYECTOS/Scripting3_A2/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/6/YR/FDDZX389LQYD5F0AA2XRMB.uasset",
+				"D:/Unreal/PROYECTOS/Scripting3_A2/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/5/QN/31A1X64KMGPVWHH5KE96MH.uasset",
+				"D:/Unreal/PROYECTOS/Scripting3_A2/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/5/R4/JSS73GUODOXW4TBUCO2GBM.uasset"
+			]
+		}
+	]
+}
